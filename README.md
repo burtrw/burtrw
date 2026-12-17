@@ -1,12 +1,12 @@
 # Hey, I'm Ronnie 👋
 
-I build software in Austin, Texas. Most recently, I led product and AI at WordPress.com, where I worked on website generation, AI agents, and how to tell whether a faster, cheaper model was still doing a good job.
+I build software in Austin, Texas. Most recently, I led product and AI at WordPress.com, where I got my hands dirty with AI agents, evals, observability, and the economics of running AI at scale.
 
 I used to teach math. These days, some of my most opinionated users are my three kids.
 
 ## What I'm building at home
 
-**[DadLingo](https://github.com/burtrw/dadlingo)** is a math game I built for my kids. They get short lessons, streaks, and word problems about things they love. I get an email with every problem they missed, so I know what to sit down and work through with them.
+**[DadLingo](https://github.com/burtrw/dadlingo)** is a math game I built for my kids. They get bite-sized lessons, streaks, and word problems about things they love, with our family dog, Ranger, as their guide. I get an email with every problem they missed, so I know what to sit down and work through with them.
 
 We started with reducing fractions. The same idea shows up in a few different ways, from reading shaded bars to matching equivalent fractions. The game runs in plain JavaScript, with a Cloudflare Worker and D1 keeping progress in sync across devices.
 
