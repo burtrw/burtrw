@@ -17,7 +17,7 @@ We started with reducing fractions. The same idea shows up in a few different wa
 ## A few things I worked on at Automattic
 
 - **Gravatar** — I led the team as we expanded beyond avatars. I wrote about [why we rebuilt the API and opened up profiles to developers](https://blog.gravatar.com/2024/06/03/profiles-as-a-service/).
-- **WordPress** — I [proposed making Gravatar profiles embeddable in WordPress Core](https://core.trac.wordpress.org/ticket/62467). I've also [reported bugs and joined product discussions in Gutenberg](https://github.com/WordPress/gutenberg/issues?q=involves%3Aburtrw).
+- **WordPress** — Over the years, I’ve earned props as a [WordPress Core contributor](https://profiles.wordpress.org/burtrw/). I [proposed making Gravatar profiles embeddable in WordPress Core](https://core.trac.wordpress.org/ticket/62467). I've also [reported bugs and joined product discussions in Gutenberg](https://github.com/WordPress/gutenberg/issues?q=involves%3Aburtrw).
 - **Sensei LMS** — I led the team through a turnaround that doubled revenue in a year. Two changes I proposed were [helping teachers find questions across lessons](https://github.com/Automattic/sensei/issues/5081) and [letting them set a course end date](https://github.com/Automattic/sensei/issues/4841).
 
 [My blog](https://ronnieburt.com) · [LinkedIn](https://www.linkedin.com/in/ronnieburt/) · [Gravatar](https://ronnie.link)
